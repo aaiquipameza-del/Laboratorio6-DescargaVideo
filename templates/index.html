@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Descargar video (YouTube / Instagram / TikTok)</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+        .error { color: darkred; }
+        .info { color: #0a6; }
+        label { display:block; margin-bottom:0.25rem; }
+        input[type="text"] { width:100%; padding:0.5rem; font-size:1rem; }
+        button { margin-top:0.5rem; padding:0.5rem 1rem; }
+    </style>
+ </head>
+<body>
+    <h1>Descargador de video</h1>
+
+    <p>Pegue la URL pública de YouTube, Instagram, TikTok.</p>
+
+    <form method="post" action="/">
+        <label for="url">URL del video:</label>
+        <input id="url" name="url" type="text" placeholder="https://..." required>
+        <button type="submit">Descargar</button>
+    </form>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+    <hr>
+
+    <p style="font-size:0.9rem; color:#666"></p>
+
+</body>
+</html>
